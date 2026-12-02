@@ -88,8 +88,10 @@ httpd.serve_forever()
 ```
 
 # OUTPUT:
-![alt text](<../web ex1.png>)
-![alt text](../table-web.png)
+
+![alt text](<Screenshot 2026-11-18 135704.png>)
+
+![alt text](<Screenshot 2026-11-18 140106.png>)
 
 
 # RESULT:
