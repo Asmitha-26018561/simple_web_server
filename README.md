@@ -88,11 +88,7 @@ httpd.serve_forever()
 ```
 
 # OUTPUT:
-
-![alt text](<Screenshot 2026-11-18 135704.png>)
-
+![alt text](<Screenshot 2026-12-08 081042.png>)
 ![alt text](<Screenshot 2026-11-18 140106.png>)
-
-
 # RESULT:
 The program for implementing simple webserver is executed successfully.
